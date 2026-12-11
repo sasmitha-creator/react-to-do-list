@@ -1,5 +1,11 @@
 # React + Vite
 
+## GitHub Pages
+
+The site is built and deployed automatically to GitHub Pages when changes are
+pushed to `main`. In the repository's **Settings → Pages**, set the build and
+deployment source to **GitHub Actions**.
+
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
 Currently, two official plugins are available:
